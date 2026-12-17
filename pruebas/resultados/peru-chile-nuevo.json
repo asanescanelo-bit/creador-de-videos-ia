@@ -1,0 +1,85 @@
+{
+ "caso": "peru-chile",
+ "version": "nuevo",
+ "segundos": 839,
+ "avisos": [],
+ "recursos": [
+  "toma",
+  "toma",
+  "toma"
+ ],
+ "personas_en_escenas": 0.0,
+ "cerca": 0.62,
+ "mueve": [
+  "acerca",
+  "aleja",
+  "quieta",
+  "recorre"
+ ],
+ "pasos": [
+  "barrido",
+  "fundido"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": 5.0,
+  "vueltas": 2,
+  "fallas": [
+   {
+    "escena": "E1",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_mapa",
+    "que": "Perú se ve pequeño y Chile es un hilo fino. No se aprecia que Perú sea ancho ni que ocupe el tercio superior. La mitad izquierda es un bloque azul sin información. Además, Chile queda cortado en el borde inferior.",
+    "arreglo": "Encuadrar el mapa completo con Perú más grande y Chile entero dentro del cuadro. Reducir el azul del Pacífico. Dejar claro que son dos países vecinos."
+   },
+   {
+    "escena": "E2",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_mapa",
+    "que": "La cámara se acerca a Perú y Chile sale por abajo. La frase habla de la franja larga entre cordillera y mar, pero lo que más se ve es Perú. La franja no se ve entera. En la segunda foto aparecen la cordillera dentada y una zona azul más oscura, que no se entienden sin explicación.",
+    "arreglo": "Hacer que la cámara baje siguiendo la franja chilena. Mostrar la cordillera al este y el mar al oeste, con Chile centrado."
+   },
+   {
+    "escena": "E3",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_mapa",
+    "que": "La cinta amarilla ondulada que marca los 4300 km queda desplazada hacia el mar, sobre el azul y al lado de Chile. Las etiquetas '4300 km' y '177 km' quedan pequeñas y en la esquina. La cinta de 177 km casi no se distingue. En la foto inicial Perú tapa o corta el inicio de Chile.",
+    "arreglo": "Poner la cinta de 4300 km pegada a la franja de Chile, de punta a punta. Dibujar el ancho de 177 km como una flecha corta y visible. Agrandar las etiquetas."
+   },
+   {
+    "escena": "E4",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_mapa",
+    "que": "Perú se pinta de un ocre más oscuro y aparece un cuadro con dos cajas (naranja y roja) que no se entiende. No se ve que Perú tenga casi el doble de territorio. Chile se ve diminuto y la comparación de áreas queda confusa. El cuadro de las cajas flota sin explicación.",
+    "arreglo": "Mostrar dos bloques de área con proporción 2:1, con Perú y Chile rotulados. Si no, resaltar ambos países sobre el mapa. Agrandar el cuadro y alinearlo con los países."
+   },
+   {
+    "escena": "E7",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_selva",
+    "que": "El mapa de Perú cambia de forma respecto a E1 (más ancho, más redondeado) y la franja chilena parece un palo. Chile está cortado por abajo, apenas conectado con Perú. Con la selva verde ocupando una parte, no se ve que sea más de la mitad. Las hojas borrosas de los bordes distraen.",
+    "arreglo": "Mantener la silueta de E1. Hacer que la selva verde cubra claramente más de la mitad del país. Quitar o reducir las hojas desenfocadas."
+   }
+  ]
+ },
+ "consumo": {
+  "llamadas": 13,
+  "entrada": 164484,
+  "salida": 78273,
+  "equivale_usd": 2.014,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 13,
+    "entrada": 164484,
+    "salida": 78273,
+    "seg": 779.2
+   }
+  }
+ }
+}

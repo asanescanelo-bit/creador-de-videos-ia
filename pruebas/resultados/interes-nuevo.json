@@ -1,0 +1,74 @@
+{
+ "caso": "interes",
+ "version": "nuevo",
+ "segundos": 164,
+ "avisos": [],
+ "recursos": [
+  "toma",
+  "grafico",
+  "toma"
+ ],
+ "personas_en_escenas": 0.0,
+ "cerca": 0.0,
+ "mueve": [
+  "quieta"
+ ],
+ "pasos": [
+  "subir",
+  "fundido"
+ ],
+ "dibujos": 2,
+ "evaluacion": {
+  "nota": 4.0,
+  "vueltas": 2,
+  "fallas": [
+   {
+    "escena": "E7",
+    "gravedad": "critica",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "La etiqueta 'SIMPLE' casi no se lee en E7 y E8. Es gris sobre la mesa marrón oscura y se pierde. Quien mira no sabe cuál columna es cuál. 'COMPUESTO' se lee algo mejor.",
+    "arreglo": "Poner la etiqueta sobre su chapa de papel gris claro, como en E1–E3, o subirla a un color claro con más contraste. Mantener las dos etiquetas con el mismo estilo."
+   },
+   {
+    "escena": "E4",
+    "gravedad": "critica",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "En el gráfico, las etiquetas 'Compuesto' y 'Simple' se encimen entre sí y con el número ('130 soles' en E4, '200 soles' en E4 y '213 soles' en E5). Quedan ilegibles. Las dos líneas casi se tapan, aunque eso es verdad en ese momento.",
+    "arreglo": "Mostrar solo el número del simple, o separar las etiquetas con líneas guía hacia arriba y hacia abajo. Mostrar los nombres de las series solo cuando las líneas ya se separen."
+   },
+   {
+    "escena": "E6",
+    "gravedad": "importante",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "La curva del compuesto llega al borde superior del gráfico. Su etiqueta queda diminuta y cortada, y el número 1745 apenas se lee. El gráfico es pequeño y deja vacío todo el tercio inferior de la pantalla. El punto final, que es el dato clave, es lo más débil de la imagen.",
+    "arreglo": "Agrandar el gráfico para que ocupe más alto. Dejar margen sobre la cima de la curva. Poner un punto y el número '1745' grandes al final de la curva del compuesto, con el mismo tamaño que el '400'."
+   },
+   {
+    "escena": "E5",
+    "gravedad": "importante",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "Se pierde el punto. El gráfico es pequeño y se queda en la parte media. El tamaño del texto de las etiquetas cambia de una foto a otra: pasa de normal a diminuto en E6. El eje Y cambia de escala de una foto a otra.",
+    "arreglo": "Fijar la escala del eje y el tamaño de las etiquetas desde el inicio del gráfico. Llenar el cuadro mejor, con el gráfico más grande y centrado."
+   }
+  ]
+ },
+ "consumo": {
+  "llamadas": 9,
+  "entrada": 89052,
+  "salida": 31920,
+  "equivale_usd": 0.832,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 9,
+    "entrada": 89052,
+    "salida": 31920,
+    "seg": 289.6
+   }
+  }
+ }
+}

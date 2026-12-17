@@ -1,0 +1,26 @@
+{
+ "caso": "agujero",
+ "version": "antes",
+ "segundos": 183,
+ "avisos": [],
+ "recursos": [
+  "teatro",
+  "teatro",
+  "teatro"
+ ],
+ "personas_en_escenas": 0.25,
+ "cerca": 0.12,
+ "mueve": [
+  "quieta"
+ ],
+ "pasos": [
+  "fundido",
+  "fundido"
+ ],
+ "dibujos": 5,
+ "evaluacion": {
+  "nota": null,
+  "vueltas": null,
+  "fallas": null
+ }
+}

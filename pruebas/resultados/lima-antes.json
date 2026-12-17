@@ -1,0 +1,26 @@
+{
+ "caso": "lima",
+ "version": "antes",
+ "segundos": 231,
+ "avisos": [],
+ "recursos": [
+  "teatro",
+  "teatro",
+  "teatro"
+ ],
+ "personas_en_escenas": 0.88,
+ "cerca": 0.12,
+ "mueve": [
+  "quieta"
+ ],
+ "pasos": [
+  "fundido",
+  "fundido"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": null,
+  "vueltas": null,
+  "fallas": null
+ }
+}

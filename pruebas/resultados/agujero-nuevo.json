@@ -1,0 +1,76 @@
+{
+ "caso": "agujero",
+ "version": "nuevo",
+ "segundos": 1106,
+ "avisos": [],
+ "recursos": [
+  "toma",
+  "toma",
+  "toma"
+ ],
+ "personas_en_escenas": 0.0,
+ "cerca": 0.5,
+ "mueve": [
+  "acerca",
+  "aleja",
+  "quieta"
+ ],
+ "pasos": [
+  "fundido",
+  "circulo"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": 7.0,
+  "vueltas": 1,
+  "fallas": [
+   {
+    "escena": "E7",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_disco_gas",
+    "que": "En la segunda foto el disco de gas se sale del cuadro por los dos lados. Los trazos del anillo son rectángulos entrecortados que parecen un fallo de render, y hay un corte cuadrado sobre el disco negro. El gas se ve roto en vez de brillante y girando.",
+    "arreglo": "Reducir el ancho del anillo para que quepa entero con margen. Dibujar el remolino con arcos continuos de borde ondulante, sin bloques rectos. Pasar bien el tramo de atrás y el de adelante del disco negro."
+   },
+   {
+    "escena": "E8",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_disco_gas",
+    "que": "Al empezar la escena, la nota 'dibujo basado en la imagen de M87, 2019' está cortada por el borde inferior y no se lee. Al final se lee, pero queda pegada a manchas oscuras de polvo.",
+    "arreglo": "Subir la nota a una zona segura, unos 12% por encima del borde. Mantenerla fija desde el primer cuadro y quitar las partículas oscuras que se le acercan."
+   },
+   {
+    "escena": "E2",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_tierra_canica",
+    "que": "La canica y la regla miden unos 30 px en una pantalla casi vacía. En el celular no se reconoce una canica y el 'menos de 2 cm' flota sin referencia. La escena casi no muestra que la Tierra se comprimió.",
+    "arreglo": "Agrandar la canica y la regla, por ejemplo cuatro veces. Mostrar la Tierra encogiéndose hasta la canica junto a una mano o una moneda. Dejar el texto '2 cm' junto a ella."
+   },
+   {
+    "escena": "E5",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_estrella_colapso",
+    "que": "E5 y E6 son casi la misma imagen: un punto negro pequeño con un círculo discontinuo y mucho espacio vacío. No hay rótulo ni flecha de 'borde invisible' ni de 'lo que cruza no vuelve'. En E6 no se ve nada que muestre 'no se puede ver'.",
+    "arreglo": "En E5, agrandar el disco con el horizonte y mostrar una partícula que cruza la línea y desaparece, con el rótulo 'horizonte de sucesos'. En E6, mostrar el disco negro casi invisible contra el fondo, con un signo de ojo tachado o una luz que no llega."
+   }
+  ]
+ },
+ "consumo": {
+  "llamadas": 10,
+  "entrada": 106706,
+  "salida": 37421,
+  "equivale_usd": 1.04,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 10,
+    "entrada": 106706,
+    "salida": 37421,
+    "seg": 367.7
+   }
+  }
+ }
+}

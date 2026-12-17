@@ -1,0 +1,106 @@
+{
+ "caso": "lima",
+ "version": "nuevo",
+ "segundos": 878,
+ "avisos": [],
+ "recursos": [
+  "toma",
+  "toma",
+  "grafico",
+  "teatro",
+  "toma"
+ ],
+ "personas_en_escenas": 0.0,
+ "cerca": 0.38,
+ "mueve": [
+  "acerca",
+  "aleja",
+  "quieta",
+  "recorre",
+  "sube"
+ ],
+ "pasos": [
+  "acercar",
+  "corte",
+  "corte",
+  "fundido"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": 4.0,
+  "vueltas": 2,
+  "fallas": [
+   {
+    "escena": "E6",
+    "gravedad": "critica",
+    "parte": "motor",
+    "pieza": null,
+    "que": "Primero la pantalla está casi vacía, con un punto diminuto en el centro. Después aparece una línea vertical con datos que no se comparan con nada: el 2017 queda en la parte baja y es el dato principal. Los textos son muy pequeños para leerlos en un celular, y la cifra de «9 millones» queda como un renglón chico.",
+    "arreglo": "Mostrar dos barras o dos siluetas de ciudad, de 600 mil y de 9 millones, con las cifras grandes. Que la imagen empiece llena desde el primer cuadro."
+   },
+   {
+    "escena": "E1",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_lima_crece",
+    "que": "En la primera foto de E1 el encuadre es otro. El mar es una franja mínima abajo y la ciudad queda en medio de la arena, sin acantilado ni mar grande. En la foto final la cámara ya está en un lugar distinto, con la línea dorada más grande y el borde abierto. La segunda foto de E1 y la primera de E2 muestran encuadres distintos de lo que debía ser una sola toma fija. El encuadre se mueve y el mar cambia de tamaño entre fotos.",
+    "arreglo": "Fijar la cámara de toda la toma lima_crece. Que el mar, el acantilado y la cordillera ocupen siempre el mismo lugar, y que solo crezca la ciudad. Si hay movimiento de cámara, que sea lento y que se note que es la misma escena."
+   },
+   {
+    "escena": "E2",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_lima_crece",
+    "que": "En la primera foto de E2 aparece un 'DE' rojo grande y suelto sobre la ciudad. Parece un error de subtítulo o de texto que se coló, y no tiene sentido sin sonido. La línea dorada tampoco se ve cerrada. Además la ciudad queda en la parte de arriba y el mar ocupa más de la mitad inferior, así que hay espacio muerto.",
+    "arreglo": "Quitar el 'DE' rojo. Si es una etiqueta, que diga algo legible como '1940' junto a la línea dorada. Centrar la ciudad en el encuadre y reducir el mar."
+   },
+   {
+    "escena": "E2",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_lima_crece",
+    "que": "Los migrantes son manchas oscuras con rojo, apiladas en hilera sobre la cordillera, y no se reconocen como personas. Parecen bultos o una columna de humo. No se entiende que son familias que llegan de la sierra.",
+    "arreglo": "Dibujar siluetas claras de personas con bultos, de tamaño más grande, caminando en fila por un camino visible que baje de la sierra hacia la ciudad. Que no se apilen unas sobre otras."
+   },
+   {
+    "escena": "E3",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_lima_crece",
+    "que": "Los puntos de esteras alrededor de la ciudad son diminutos y oscuros, y se confunden con el fondo de arena. Casi no se ven como casas. Al final de E3 los migrantes casi no se distinguen y las esteras son demasiado pocas para decir que se levantaron barrios.",
+    "arreglo": "Hacer las viviendas de esteras más grandes y de un color claro de paja, con contraste contra la arena. Poner más cantidad, rodeando la ciudad en bloques."
+   },
+   {
+    "escena": "E5",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_lote",
+    "que": "La primera foto de E5 es un plano lejano con miles de casitas, y la casa del primer plano queda diminuta. La siguiente muestra los cerros llenos con etiquetas. El plano casi no se parece a E4 y no se entiende como la misma ladera. Las etiquetas de Villa El Salvador y de los otros distritos se montan sobre los cerros, y la de 'Comas' en la primera foto es ilegible por pequeña.",
+    "arreglo": "Hacer un alejamiento continuo desde el lote hasta la ladera, con las etiquetas desde el inicio y de tamaño legible. Que la etiqueta de Comas tenga el mismo tamaño que las otras."
+   },
+   {
+    "escena": "E8",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_lima_hoy",
+    "que": "La ciudad de hoy es un tapiz plano de ladrillos naranja, sin pistas ni manzanas reconocibles, y la franja de mar se ve apagada, verdosa y distinta al mar azul de E1 a E3. La línea dorada queda como un óvalo pequeño en el centro, con las manzanas crema, y no se parece a la línea de 1940. No se entiende que la ciudad trepa por las laderas, porque parece un fondo de ladrillos. Las pistas grises salen como rayos desde el centro.",
+    "arreglo": "Usar el mismo azul del mar y la misma posición del acantilado que en E1. Dibujar la ciudad con manzanas rojas y pistas grises en cuadrícula, y que suba por los cerros. Dibujar la línea dorada con la misma forma y el mismo tamaño que en E1, en el mismo sitio."
+   }
+  ]
+ },
+ "consumo": {
+  "llamadas": 16,
+  "entrada": 230371,
+  "salida": 85663,
+  "equivale_usd": 2.259,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 16,
+    "entrada": 230371,
+    "salida": 85663,
+    "seg": 813.1
+   }
+  }
+ }
+}

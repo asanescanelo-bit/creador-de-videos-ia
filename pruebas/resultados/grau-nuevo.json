@@ -1,0 +1,80 @@
+{
+ "caso": "grau",
+ "version": "nuevo",
+ "segundos": 631,
+ "avisos": [],
+ "recursos": [
+  "toma",
+  "teatro",
+  "teatro",
+  "teatro"
+ ],
+ "personas_en_escenas": 0.62,
+ "cerca": 0.38,
+ "mueve": [
+  "acerca",
+  "aleja",
+  "baja",
+  "quieta",
+  "sacude"
+ ],
+ "pasos": [
+  "acercar",
+  "fundido",
+  "fundido"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": 4.0,
+  "vueltas": 2,
+  "fallas": [
+   {
+    "escena": "E3",
+    "gravedad": "critica",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "Un marinero cortado por el borde inferior derecho, casi invisible, aparece en el suelo/arena. La voz habla de la decisión de Grau, pero no se ve a ningún náufrago en el agua. El barco y Grau están sobre la arena, no en el mar.",
+    "arreglo": "Quitar al marinero cortado o ponerlo completo, en el agua y visible. Poner el barco en el agua y a Grau dudando en cubierta. Mostrar a los náufragos pequeños al fondo."
+   },
+   {
+    "escena": "E4",
+    "gravedad": "critica",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "La voz dice que ordenó bajar los botes y sacar náufragos, pero se ve a un capitán de gorra blanca de pie en un bote sobre la arena y a un hombre tumbado en la arena. No se ve ningún rescate en el agua. Aparece un personaje nuevo sin explicación y el náufrago flota fuera del agua.",
+    "arreglo": "Poner el bote en el agua con el marinero subiendo a un náufrago al bote. Quitar o justificar al segundo capitán. Mantener a Grau ordenando desde el barco."
+   },
+   {
+    "escena": "E3",
+    "gravedad": "importante",
+    "parte": "direccion",
+    "pieza": null,
+    "que": "Barco, gente y agua están mal colocados. El barco queda sobre la arena de la playa y el mar queda detrás, así que la escena no parece mar abierto.",
+    "arreglo": "Bajar el barco y los personajes a la franja de agua turquesa y dejar la arena solo como orilla."
+   },
+   {
+    "escena": "E2",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_combate",
+    "que": "Los náufragos son una masa repetida de cabezas blancas con brazos levantados. Parecen un patrón y no marinos agarrados a restos. No hay restos ni maderas. En la primera foto de E2 solo hay un objeto minúsculo y poco claro en el agua.",
+    "arreglo": "Mostrar menos náufragos, más grandes, agarrados a tablones o restos del mástil. Que ya estén en la primera foto de la escena."
+   }
+  ]
+ },
+ "consumo": {
+  "llamadas": 13,
+  "entrada": 131525,
+  "salida": 51113,
+  "equivale_usd": 1.31,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 13,
+    "entrada": 131525,
+    "salida": 51113,
+    "seg": 488.4
+   }
+  }
+ }
+}

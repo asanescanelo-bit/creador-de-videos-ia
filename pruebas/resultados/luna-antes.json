@@ -1,0 +1,28 @@
+{
+ "caso": "luna",
+ "version": "antes",
+ "segundos": 235,
+ "avisos": [],
+ "recursos": [
+  "teatro",
+  "teatro",
+  "teatro",
+  "teatro"
+ ],
+ "personas_en_escenas": 0.62,
+ "cerca": 0.0,
+ "mueve": [
+  "quieta"
+ ],
+ "pasos": [
+  "fundido",
+  "fundido",
+  "fundido"
+ ],
+ "dibujos": 2,
+ "evaluacion": {
+  "nota": null,
+  "vueltas": null,
+  "fallas": null
+ }
+}

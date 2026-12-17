@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Video</title>
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
+section{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+svg{overflow:visible}svg *{transform-box:fill-box;transform-origin:center;fill-rule:evenodd}
+svg [transform]{transform-box:view-box;transform-origin:0 0} /* las piezas colocadas con el atributo transform usan las coordenadas normales de SVG */
+#sub{position:absolute;z-index:99;left:50%;top:1410px;white-space:nowrap;font:700 76px/1 Bahnschrift,'Segoe UI';font-stretch:87%;padding:22px 36px 18px;border-radius:24px}
+#sub .on{color:var(--on)}
+</style><body>
+<script src="motor.js"></script><script src="plantillas.js"></script><script src="personajes.js"></script><script src="lugares.js"></script><script src="objetos.js"></script><script src="pintar.js"></script><script src="graficos.js"></script><script src="direccion.js"></script><script src="cuento.js"></script>
+<script>
+window.AVISOS = [];
+/* video.html?trabajos/mi-video  carga la ficha de esa carpeta */
+const s = document.createElement('script'); s.src = decodeURIComponent(location.search.slice(1)) + '/ficha.js';
+const carga = (u, nom) => new Promise(ok => { const z = document.createElement('script'); let err = null; const oye = e => { err = `${nom}: ${e.message} (línea ${e.lineno})`; e.preventDefault(); }; addEventListener('error', oye);
+  z.src = u; z.onload = z.onerror = () => { removeEventListener('error', oye); if (err || !P[nom]) AVISOS.push(err || nom + ': no se cargó'); ok(); }; document.body.append(z); });
+s.onload = async () => { try { const base = s.src.replace(/ficha\.js$/, '');
+  if (FICHA.formato === 'cuento') { for (const n of FICHA.propios || []) await carga(base + n + '.js', n); for (const n of FICHA.propios || []) if (P[n]) OBJ[n] = { w: 420, h: 420, d: P[n] }; await armarCuento(FICHA); seek(0); window.LISTO = 'ok'; return; } for (const e of FICHA.escenas) if (e.plantilla.startsWith('medida_')) await carga(base + e.plantilla + '.js', e.plantilla);
+  armar(FICHA); await Promise.all([...document.images].map(i => i.decode().catch(() => {}))); seek(0); window.LISTO = 'ok'; } catch (e) { window.LISTO = 'error: ' + e.stack; } };
+s.onerror = () => window.LISTO = 'error: no se pudo abrir la ficha'; document.body.append(s);
+</script></body></html>

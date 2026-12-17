@@ -1,0 +1,40 @@
+# Claves y datos privados: nunca a GitHub
+config.toml
+config.toml.*
+telegram.json*
+.telegram_*
+.env
+.env.*
+*.key
+*.pem
+.claude/
+
+# Motor que se descarga de su repositorio oficial (Instalar.bat lo hace)
+MoneyPrinterTurbo/
+MoneyPrinterTurbo-*/
+.venv/
+
+# La biblioteca de paginas leidas se queda en esta PC
+cerebro/*.db*
+
+# Resultados, modelos y temporales
+Videos listos/
+ejemplos/
+pruebas de voz/
+animaciones/trabajos/
+animaciones/modelos/
+animaciones/muestras/
+animaciones/muestra1/
+animaciones/memoria.json
+animaciones/memoria_musica.json
+musica/*
+!musica/catalogo.json
+!musica/README.md
+__pycache__/
+*.pyc
+*.log
+*.mp4
+*.mp3
+*.wav
+
+Para revisar/

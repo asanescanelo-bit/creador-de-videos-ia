@@ -1,0 +1,104 @@
+{
+ "caso": "luna",
+ "version": "nuevo",
+ "segundos": 745,
+ "avisos": [],
+ "recursos": [
+  "toma",
+  "toma",
+  "toma",
+  "toma"
+ ],
+ "personas_en_escenas": 0.0,
+ "cerca": 0.62,
+ "mueve": [
+  "acerca",
+  "aleja",
+  "baja",
+  "quieta",
+  "recorre"
+ ],
+ "pasos": [
+  "subir",
+  "barrido",
+  "fundido"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": 4.0,
+  "vueltas": 2,
+  "fallas": [
+   {
+    "escena": "E1",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_playa",
+    "que": "La frase habla de la Luna que desaparece y de noches más oscuras. En la primera foto la Luna está cortada en el borde superior y los subtítulos la tapan. En la segunda la Luna ya no está, pero la escena apenas cambia. La barca queda en el agua y el mar ocupa media pantalla. No se ve que la Luna 'desaparece'.",
+    "arreglo": "Mostrar la Luna completa y bien encuadrada, sin que el subtítulo la tape. Después apagarla o hacerla desvanecerse, y oscurecer la escena de forma visible. Dejar la barca varada en la arena seca, como dice la descripción."
+   },
+   {
+    "escena": "E2",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_playa",
+    "que": "En 'el cambio más grande vendría del mar' la pantalla está casi vacía: cielo oscuro y una franja de mar abajo. La barca está cortada en el borde inferior y casi no se ve. Falta composición y el punto de atención no queda claro.",
+    "arreglo": "Encuadrar el mar y la barca completos, con la orilla bien visible. Mostrar la marea retirándose o el agua en movimiento. No dejar el 70% de la pantalla como cielo vacío."
+   },
+   {
+    "escena": "E3",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_mareas",
+    "que": "En el esquema de las mareas, la Luna es diminuta y está lejos. Las flechas de jalón son pequeñas y de color gris claro, sobre un fondo oscuro, y casi no se leen. El óvalo de océano parece deformarse solo hacia la Luna. La Tierra tiene tres continentes iguales que parecen manchas verdes sueltas.",
+    "arreglo": "Agrandar la Luna y las flechas de gravedad. Hacer la deformación de las mareas más clara, con abultamiento a ambos lados. Dibujar continentes reconocibles."
+   },
+   {
+    "escena": "E4",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_mareas",
+    "que": "En 'solo quedaría el empuje del Sol… un tercio de las de hoy' no se ve la Luna ni la reducción a un tercio. El óvalo de océano sigue casi igual de deformado entre las dos fotos. Se ve el Sol y sus flechas, pero no el cambio de mareas ni la comparación con 'hoy'. El Sol está pegado a la esquina y la leyenda lo tapa un poco.",
+    "arreglo": "Mostrar el óvalo grande de la marea actual y que se encoge a un tercio. Alejar el Sol de la esquina y de la leyenda. Poner una etiqueta como '1/3'."
+   },
+   {
+    "escena": "E5",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_eje",
+    "que": "Los esquemas del eje (E5, E6, E7) están cubiertos por un resplandor naranja grande que lava la Tierra. La varilla roja y los continentes se ven tapados y apagados. La Luna y el Sol son diminutos y quedan tenues. El texto 'FRENO' queda apenas legible sobre el halo. La leyenda 'esquema, no a escala' casi no se lee. No se ve que la Luna frene nada.",
+    "arreglo": "Quitar o reducir mucho el halo naranja. Dar contraste a la Tierra y a la varilla roja. Hacer la Luna más grande y más clara, con una flecha o un anillo que muestre el 'freno'. Subir el contraste de la leyenda."
+   },
+   {
+    "escena": "E6",
+    "gravedad": "importante",
+    "parte": "dibujo",
+    "pieza": "propio_toma_eje",
+    "que": "El cambio de inclinación apenas se entiende. El eje rojo cambia de ángulo, pero con el halo y varios trazos fantasma encimados (línea gris vertical, arcos, órbita) la imagen es confusa. El recuadro 'millones de años' tapa la parte baja de la Tierra y compite con la leyenda.",
+    "arreglo": "Mostrar dos posiciones claras del eje, antes y después, con una flecha de giro. Mover el recuadro de 'millones de años' fuera de la Tierra. Quitar los trazos fantasma."
+   },
+   {
+    "escena": "E7",
+    "gravedad": "critica",
+    "parte": "dibujo",
+    "pieza": "propio_toma_eje",
+    "que": "En la segunda foto la Tierra queda cortada en el borde izquierdo, con la Luna diminuta al centro. 'Cada año' no se ve en el plano: la Luna es una bolita pequeña con una flecha roja minúscula. La etiqueta '4 cm por año' está en gris tenue sobre el halo y apenas se lee. En la primera foto aún aparece el recuadro 'millones de años' de la escena anterior, que no corresponde a esta frase.",
+    "arreglo": "Mantener la Tierra completa y dentro del cuadro. Hacer la Luna más grande, con una flecha clara que muestre cómo se aleja. Subir el contraste de la etiqueta '4 cm por año'. Quitar el recuadro 'millones de años'."
+   }
+  ]
+ },
+ "consumo": {
+  "llamadas": 13,
+  "entrada": 171364,
+  "salida": 63519,
+  "equivale_usd": 1.591,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 13,
+    "entrada": 171364,
+    "salida": 63519,
+    "seg": 616.7
+   }
+  }
+ }
+}

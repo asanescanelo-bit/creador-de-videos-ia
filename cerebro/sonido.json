@@ -1,0 +1,12 @@
+{
+ "lufs": -16,
+ "tolerancia": 0.5,
+ "pico": -1.0,
+ "entrada": 0.6,
+ "salida": 1.4,
+ "silencio": 1.2,
+ "desfase_final": 0.08,
+ "desfase_voz": 0.06,
+ "voz_sobre_musica": 10,
+ "niveles": {"musica_con_voz": -16, "musica_sola": -8, "efectos": 0, "ambiente": -27}
+}

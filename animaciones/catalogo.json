@@ -1,0 +1,16 @@
+{
+  "gancho": {"para": "abrir el video con fuerza", "campos": {"antetitulo": 24, "titulo": 38, "emoji": 4}},
+  "dato": {"para": "una idea suelta con un simbolo", "campos": {"antetitulo": 24, "titulo": 42, "emoji": 4}},
+  "cifra": {"para": "un numero impactante que cuenta hacia arriba", "campos": {"valor": 10, "unidad": 22, "detalle": 60, "emoji": 4}},
+  "comparacion": {"para": "dos cantidades en barras", "campos": {"titulo": 26, "a": {"nombre": 20, "valor": 9, "emoji": 4}, "b": {"nombre": 20, "valor": 9, "emoji": 4}}},
+  "linea_tiempo": {"para": "2 a 4 momentos en orden", "lista": "hitos", "campos": {"hitos": {"fecha": 12, "texto": 42}}},
+  "mapa": {"para": "ubicar un lugar del Peru (ciudad o region)", "campos": {"titulo": 26, "lugar": 16}},
+  "lista": {"para": "2 a 4 razones o elementos", "lista": "items", "campos": {"titulo": 24, "items": {"emoji": 4, "texto": 38}}},
+  "cita": {"para": "frase textual que aparece en una fuente, o la opinion en primera persona", "campos": {"texto": 110, "autor": 32}},
+  "contraste": {"para": "dos ideas opuestas", "campos": {"arriba": {"emoji": 4, "texto": 22}, "abajo": {"emoji": 4, "texto": 22}}},
+  "causa_efecto": {"para": "una cosa lleva a otra", "campos": {"causa": {"emoji": 4, "texto": 38}, "efecto": {"emoji": 4, "texto": 28}}},
+  "pregunta": {"para": "pregunta que da suspenso", "campos": {"texto": 46}},
+  "mito_realidad": {"para": "corregir una creencia", "campos": {"mito": 46, "realidad": 46}},
+  "medida": {"para": "escena unica dibujada especialmente para este tema: la mas memorable", "campos": {"descripcion": 400, "titulo": 34, "emoji": 4}},
+  "cierre": {"para": "terminar el video", "campos": {"titulo": 34, "emoji": 4}}
+}

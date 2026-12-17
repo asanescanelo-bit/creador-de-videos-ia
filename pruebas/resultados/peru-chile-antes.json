@@ -1,0 +1,28 @@
+{
+ "caso": "peru-chile",
+ "version": "antes",
+ "segundos": 199,
+ "avisos": [],
+ "recursos": [
+  "teatro",
+  "teatro",
+  "teatro",
+  "teatro"
+ ],
+ "personas_en_escenas": 0.5,
+ "cerca": 0.12,
+ "mueve": [
+  "quieta"
+ ],
+ "pasos": [
+  "fundido",
+  "fundido",
+  "fundido"
+ ],
+ "dibujos": 3,
+ "evaluacion": {
+  "nota": null,
+  "vueltas": null,
+  "fallas": null
+ }
+}

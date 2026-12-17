@@ -1,0 +1,212 @@
+{
+ "trabajo": "guion-ceviche",
+ "antes": {
+  "voz": [
+   "En una carretilla peruana, un ceviche cuesta 5 soles.",
+   "En un restaurante fino de Doha, uno parecido cuesta más de 40 dólares.",
+   "¿Cómo llegó casi el mismo plato tan lejos?",
+   "Muchos creen que viajó solo, de boca en boca.",
+   "Pero en los noventa, casi nadie en el Perú veía la cocina como profesión.",
+   "Gastón Acurio, un cocinero formado afuera, abrió un restaurante fino con ayuda de familiares y amigos.",
+   "Su idea era sacar la comida peruana del huarique y servirla con calidad para competir en cualquier país.",
+   "Con esa idea nació La Mar, su cevichería elegante, que abrió locales en otros países.",
+   "Además, varios cocineros peruanos salieron de gira para mostrar el ceviche al mundo.",
+   "La receta casi no cambió: cambió la forma de servirla, como plato de lujo."
+  ],
+  "estado": "bloquea",
+  "criticos": [
+   "\"Muchos creen que viajó solo, de boca en boca.\": dice \"Muchos\" y ninguna cita habla de tanta gente. Dilo como lo que uno podría pensar, como pregunta, atribúyelo a su fuente, o quítalo"
+  ],
+  "corregibles": [
+   "El oyente no entendió: No sé qué es un 'huarique' (supongo que es un lugar humilde de comer, pero no lo explican).",
+   "El oyente no entendió: No queda claro por qué ese cambio llevó el plato a Doha en particular, el video empieza con Doha y luego no vuelve a mencionarlo.",
+   "El oyente no entendió: No sé quién es Gastón Acurio ni por qué su caso sería importante, solo me dicen que es un cocinero formado afuera."
+  ],
+  "gustos": [
+   "Las relaciones entre hechos son reales y se dicen con su fuerza justa: Las fuentes muestran que La Mar es parte de la expansión de Acurio y que es gourmet. Ninguna dice que La Mar naciera de esa idea concreta del huarique, así que la unión «con esa idea nació» es una inferencia sin respaldo directo. Además, «Su idea era...» en la frase 7 pone en boca de Acurio una frase de un profesor (Quiroga) en F7, aunque F15 sí apoya su intención de posicionar la cocina afuera. (frase: \"Con esa idea nació La Mar, su cevichería elegante, que abrió locales en otros países.\") Arreglo: Suavizar el enlace: «Una de sus apuestas fue La Mar, su cevichería elegante, que abrió locales en otros países». En la frase 7, dejar «Su plan era llevar la cocina peruana al mundo, con calidad para competir en cualquier país».",
+   "El cierre nace de lo contado y solo sirve para este tema: Nace de lo contado y cuadra con F16. Pero repite el contraste del inicio y no enuncia la conclusión que responde a «viajó solo»: que lo llevó un proyecto, no el boca a boca. (frase: \"La receta casi no cambió: cambió la forma de servirla, como plato de lujo.\") Arreglo: Cerrar con la tesis: «No viajó solo: lo llevó un proyecto que lo sirvió como plato de lujo». Así se enlaza con la frase 4.",
+   "El oyente seguiría de largo: En la frase 5 ('en los noventa, casi nadie en el Perú veía la cocina como profesión') seguiría de largo un poco, porque no se ve cómo se conecta con el ceviche y suena a dato suelto antes de llegar al personaje."
+  ],
+  "editor": 7.3,
+  "oyente": 5.5,
+  "promesa": {
+   "inicio": "Cómo llegó casi el mismo plato barato de carretilla a venderse a más de 40 dólares tan lejos, y si fue solo por ser rico.",
+   "cumple": true,
+   "por_que": "Las frases 5 a 9 explican el cómo: una nueva idea de la cocina, Acurio, La Mar y la gira. El cierre explica por qué cuesta tanto: se sirve como plato de lujo. Falta decir explícitamente que no viajó solo.",
+   "arreglo": "Terminar con una frase que refute «viajó solo» y una el proyecto con el plato de lujo."
+  }
+ },
+ "nuevo": {
+  "voz": [
+   "En una carretilla de Lima, un ceviche cuesta 5 soles.",
+   "En un restaurante de Doha, uno parecido cuesta más de 40 dólares.",
+   "¿Cómo llegó tan lejos un plato de la calle?",
+   "No viajó solo, de boca en boca.",
+   "En los noventa, aquí casi nadie veía la cocina como profesión.",
+   "Gastón Acurio, un cocinero formado afuera, volvió a Lima con una idea.",
+   "Con otros cocineros, quiso sacar la comida peruana del huarique y servirla con calidad para competir en cualquier país.",
+   "Querían devolverle orgullo a un país golpeado por el terrorismo.",
+   "Por eso nació La Mar, una cevichería elegante que abrió en otros países.",
+   "Además, varios cocineros peruanos recorrieron el mundo mostrando el ceviche.",
+   "La receta casi no cambió: cambió cómo la servían, como plato de lujo."
+  ],
+  "examen": {
+   "estado": "corregir",
+   "aprobado": false,
+   "editor": 7.2,
+   "oyente": 5.5,
+   "criticos": [],
+   "pendientes": [
+    "El oyente no entendió: No sé qué es un 'huarique' (me imagino que es un local humilde, pero no lo explican)",
+    "El oyente no entendió: No queda claro qué tiene que ver el terrorismo con la cocina; la frase salta sin conectar con la anterior",
+    "El oyente no entendió: 'No viajó solo, de boca en boca' no se entiende bien: no sé quién lo llevó ni cómo"
+   ],
+   "gustos": [
+    "Las relaciones entre hechos son reales y se dicen con su fuerza justa: El «por eso» une el orgullo nacional con el nacimiento de La Mar. Las fuentes muestran que La Mar encaja en la expansión internacional de Acurio (F7, F17), pero no que naciera por el orgullo del país. También se afirma que «Con otros cocineros» quiso sacar la cocina del huarique, y la cita de F7 solo atribuye eso a Gastón. (frase: \"Por eso nació La Mar, una cevichería elegante que abrió en otros países.\") Arreglo: Cambiar «Por eso nació» por «Así llegó La Mar, una cevichería elegante que abrió en otros países». En la 7, decir «Quiso sacar la comida peruana del huarique…» sin «Con otros cocineros», o dejar a los otros cocineros para la frase 10.",
+    "El momento más fuerte es un descubrimiento con información: El hallazgo real es que el mismo ceviche, o uno muy parecido, sube de 5 soles a 40 dólares solo por cómo se presenta. Aparece al principio como dato y al final como moraleja, sin el golpe de «ahí estaba la respuesta». (frase: \"La receta casi no cambió: cambió cómo la servían, como plato de lujo.\") Arreglo: Cerrar con un eco de los números: «El mismo plato de 5 soles, servido como alta cocina, vale 40 dólares.»",
+    "El oyente seguiría de largo: La frase 'En los noventa, aquí casi nadie veía la cocina como profesión' me haría seguir de largo: es una afirmación suelta, sin ejemplo ni nada que me muestre por qué importa."
+   ],
+   "oyente_entendio": "Cuenta que un ceviche de la calle en Lima cuesta 5 soles y uno parecido en Doha cuesta más de 40 dólares. Dice que en los noventa casi nadie veía la cocina como profesión y que Gastón Acurio, cocinero que estudió afuera, volvió a Lima con la idea de sacar la comida peruana del huarique y servirla con calidad. Querían darle orgullo a un país golpeado por el terrorismo. Nació La Mar, una cevichería elegante que abrió en otros países, y varios cocineros peruanos mostraron el ceviche por el mundo. La receta casi no cambió, cambió cómo la servían, como plato de lujo.",
+   "promesa": {
+    "inicio": "Cómo un ceviche de carretilla de 5 soles llegó a venderse a más de 40 dólares en Doha.",
+    "cumple": true,
+    "por_que": "El guion responde que fue un proyecto deliberado de prestigio, con restaurantes y una gira de cocineros, y que el ceviche se sirvió como plato gourmet. El cierre no vuelve a la comparación de precios, y por eso la respuesta se siente algo suelta.",
+    "arreglo": "Cerrar con el contraste inicial: el mismo plato, presentado como alta cocina, pasó de 5 soles a 40 dólares."
+   },
+   "versiones": [
+    {
+     "forma": 1,
+     "vuelta": 1,
+     "palabras": 126,
+     "estado": "corregir",
+     "editor": 7.2,
+     "oyente": 5.5,
+     "criticos": [],
+     "corregibles": [
+      "El oyente no entendió: No sé qué es un 'huarique' (me imagino que es un local humilde, pero no lo explican)",
+      "El oyente no entendió: No queda claro qué tiene que ver el terrorismo con la cocina; la frase salta sin conectar con la anterior",
+      "El oyente no entendió: 'No viajó solo, de boca en boca' no se entiende bien: no sé quién lo llevó ni cómo"
+     ],
+     "gustos": [
+      "Las relaciones entre hechos son reales y se dicen con su fuerza justa: El «por eso» une el orgullo nacional con el nacimiento de La Mar. Las fuentes muestran que La Mar encaja en la expansión internacional de Acurio (F7, F17), pero no que naciera por el orgullo del país. También se afirma que «Con otros cocineros» quiso sacar la cocina del huarique, y la cita de F7 solo atribuye eso a Gastón. (frase: \"Por eso nació La Mar, una cevichería elegante que abrió en otros países.\") Arreglo: Cambiar «Por eso nació» por «Así llegó La Mar, una cevichería elegante que abrió en otros países». En la 7, decir «Quiso sacar la comida peruana del huarique…» sin «Con otros cocineros», o dejar a los otros cocineros para la frase 10.",
+      "El momento más fuerte es un descubrimiento con información: El hallazgo real es que el mismo ceviche, o uno muy parecido, sube de 5 soles a 40 dólares solo por cómo se presenta. Aparece al principio como dato y al final como moraleja, sin el golpe de «ahí estaba la respuesta». (frase: \"La receta casi no cambió: cambió cómo la servían, como plato de lujo.\") Arreglo: Cerrar con un eco de los números: «El mismo plato de 5 soles, servido como alta cocina, vale 40 dólares.»",
+      "El oyente seguiría de largo: La frase 'En los noventa, aquí casi nadie veía la cocina como profesión' me haría seguir de largo: es una afirmación suelta, sin ejemplo ni nada que me muestre por qué importa."
+     ],
+     "resumen_oyente": "Cuenta que un ceviche de la calle en Lima cuesta 5 soles y uno parecido en Doha cuesta más de 40 dólares. Dice que en los noventa casi nadie veía la cocina como profesión y que Gastón Acurio, cocinero que estudió afuera, volvió a Lima con la idea de sacar la comida peruana del huarique y servirla con calidad. Querían darle orgullo a un país golpeado por el terrorismo. Nació La Mar, una cevichería elegante que abrió en otros países, y varios cocineros peruanos mostraron el ceviche por el mundo. La receta casi no cambió, cambió cómo la servían, como plato de lujo.",
+     "voz": [
+      "En una carretilla de Lima, un ceviche cuesta 5 soles.",
+      "En un restaurante de Doha, uno parecido cuesta más de 40 dólares.",
+      "¿Cómo llegó tan lejos un plato de la calle?",
+      "No viajó solo, de boca en boca.",
+      "En los noventa, aquí casi nadie veía la cocina como profesión.",
+      "Gastón Acurio, un cocinero formado afuera, volvió a Lima con una idea.",
+      "Con otros cocineros, quiso sacar la comida peruana del huarique y servirla con calidad para competir en cualquier país.",
+      "Querían devolverle orgullo a un país golpeado por el terrorismo.",
+      "Por eso nació La Mar, una cevichería elegante que abrió en otros países.",
+      "Además, varios cocineros peruanos recorrieron el mundo mostrando el ceviche.",
+      "La receta casi no cambió: cambió cómo la servían, como plato de lujo."
+     ],
+     "llamadas": 3,
+     "usd": 0.3574
+    },
+    {
+     "forma": 1,
+     "vuelta": 2,
+     "palabras": 129,
+     "estado": "corregir",
+     "editor": 6.5,
+     "oyente": 5.5,
+     "criticos": [],
+     "corregibles": [
+      "Promesa sin cumplir: el inicio hace querer saber \"¿Cómo llegó un ceviche callejero de 5 soles a costar más de 40 dólares en restaurantes del mundo?\" y el final no lo responde. Las frases 7 a 10 dan los pasos (el plan de Acurio, La Mar en el extranjero, la gira), pero el cierre solo repite el contraste de precios. No junta la respuesta con su porqué: el ceviche viajó dentro de un proyecto de prestigio, servido como alta cocina. Arreglo: Reescribir la frase 11 para que diga que el ceviche salió al mundo como parte de un plan para prestigiar la cocina peruana y que por eso se sirve como plato de lujo.",
+      "El oyente no entendió: No sé qué es un huarique hasta que lo explican en la frase siguiente; en la frase 4 aparece de pronto la palabra 'cocina como profesión' y no entiendo bien por qué eso importa",
+      "El oyente no entendió: No se sabe quién es Gastón Acurio, recién después se entiende que es un cocinero",
+      "El oyente no entendió: No conecta bien el terrorismo con la cocina; no entiendo qué tiene que ver una cosa con la otra",
+      "El oyente no entendió: No sé qué es La Mar hasta que dicen que es una cevichería"
+     ],
+     "gustos": [
+      "Cada frase aporta información o emoción relevante: Repite lo que ya dice la frase 7 («sacar la comida peruana del huarique») y retrasa la historia sin aportar un dato nuevo. (frase: \"Lo más rico se comía en huariques, locales sencillos de barrio.\") Arreglo: Quitar la frase 5. Si se quiere explicar el huarique, hacerlo dentro de la frase 7.",
+      "No hay personas, situaciones, frases ni causas inventadas que parezcan reales: Las citas F7 y F15 solo hablan de «rescatar la gastronomía del huarique». No dicen que lo más rico se comiera allí ni que fueran «locales sencillos de barrio». Es un detalle añadido que las pruebas no demuestran. (frase: \"Lo más rico se comía en huariques, locales sencillos de barrio.\") Arreglo: Quitar la frase, o cambiarla por algo que sí consta: «La comida peruana se quedaba en el huarique».",
+      "El momento más fuerte es un descubrimiento con información: El descubrimiento (5 soles frente a más de 40 dólares) es real y está sostenido por F16, pero se gasta al inicio. Al final solo se repite y no revela nada nuevo. (frase: \"Casi el mismo plato de 5 soles, servido como alta cocina, pasa de 40 dólares.\") Arreglo: Dejar la comparación como gancho. En el momento fuerte final, decir lo que se descubre: lo que se exportó fue una versión gourmet del plato de la calle.",
+      "El cierre nace de lo contado y solo sirve para este tema: El cierre vuelve a las cifras del inicio en lugar de decir la conclusión de lo contado. No dice que el ceviche no viajó solo, sino dentro de un proyecto para prestigiar la cocina peruana. (frase: \"Casi el mismo plato de 5 soles, servido como alta cocina, pasa de 40 dólares.\") Arreglo: Cerrar con algo como: «El ceviche no conquistó el mundo solo: viajó dentro de un plan para prestigiar la cocina peruana, servido como plato de lujo».",
+      "No sobra ninguna frase: Si se quita, no se pierde nada, porque las frases 4 y 7 ya cubren la idea. El cierre también reutiliza lo del inicio. (frase: \"Lo más rico se comía en huariques, locales sencillos de barrio.\") Arreglo: Eliminar la frase 5 y dar al cierre contenido nuevo.",
+      "El oyente seguiría de largo: Seguiría de largo en la frase 10, 'Varios cocineros peruanos también recorrieron el mundo', porque es vaga: no dice quiénes ni qué pasó, y repite lo que ya dijeron antes."
+     ],
+     "resumen_oyente": "Cuenta que un ceviche que en Lima vale 5 soles en una carretilla, en un restaurante de Doha cuesta más de 40 dólares. Explica que en los noventa casi nadie veía la cocina como profesión y lo rico se comía en huariques. Gastón Acurio, que se formó afuera, volvió con la idea de sacar la comida peruana del huarique y servirla con calidad para competir afuera. Con el país golpeado por el terrorismo, la cocina podía dar orgullo. Abrió La Mar, una cevichería elegante en otros países, y otros cocineros peruanos también mostraron el ceviche por el mundo. Por eso el mismo plato, como alta cocina, sube de precio.",
+     "voz": [
+      "En una carretilla de Lima, un ceviche cuesta 5 soles.",
+      "En un restaurante de Doha, uno parecido cuesta más de 40 dólares.",
+      "¿Cómo llegó tan lejos un plato de la calle?",
+      "En los noventa, casi ningún peruano veía la cocina como profesión.",
+      "Lo más rico se comía en huariques, locales sencillos de barrio.",
+      "Gastón Acurio, un cocinero formado afuera, volvió a Lima con una idea.",
+      "Quiso sacar la comida peruana del huarique y servirla con calidad para competir afuera.",
+      "Con el país golpeado por el terrorismo, la cocina podía devolverle el orgullo.",
+      "Así llegó La Mar, una cevichería elegante que abrió en otros países.",
+      "Varios cocineros peruanos también recorrieron el mundo mostrando el ceviche.",
+      "Casi el mismo plato de 5 soles, servido como alta cocina, pasa de 40 dólares."
+     ],
+     "llamadas": 3,
+     "usd": 0.3997
+    },
+    {
+     "forma": 1,
+     "vuelta": 3,
+     "palabras": 129,
+     "estado": "corregir",
+     "editor": 7.0,
+     "oyente": 5.5,
+     "criticos": [],
+     "corregibles": [
+      "El oyente no entendió: No se explica cómo ese plan funcionó en concreto: quién lo armó o lo organizó, aparte de Acurio, queda sin decir.",
+      "El oyente no entendió: La frase sobre el terrorismo salta de golpe: no conecta bien con la anterior y no queda claro cómo la cocina devolvería orgullo.",
+      "El oyente no entendió: No sé qué son los 'grandes encuentros de chefs' ni cuáles fueron."
+     ],
+     "gustos": [
+      "Cada frase aporta información o emoción relevante: Repite la idea de la frase 5, con la misma cita de F7, que son las dos mitades de una sola frase. Lo mismo hace la frase 10, que dice casi lo que dirá la 11. (frase: \"Su meta era servirla con tanta calidad que compitiera en cualquier país.\") Arreglo: Unir 5 y 6 en una sola frase («Quiso sacar la comida peruana del huarique y servirla con tanta calidad que compitiera en cualquier país») y quitar la 10.",
+      "No hay personas, situaciones, frases ni causas inventadas que parezcan reales: F17 dice que la gira «viajó por el mundo para dar a conocer el ceviche» y que tuvo presencia en Asia's 50 Best, una ponencia y Madrid Fusión. No dice que allí cocinaran ceviche. Eso se infiere del propósito de la gira. Además, «otros» deja fuera que Acurio iba en esa gira. También son pequeños añadidos «de Lima» (F16 solo dice carretilla) y la definición de huarique como «comedor sencillo de barrio». (frase: \"Otros cocineros peruanos también cocinaron ceviche en grandes encuentros de chefs.\") Arreglo: Decir «Una gira de cocineros peruanos, con Acurio entre ellos, llevó el ceviche a eventos como Madrid Fusión». Eso queda dentro de lo que dice F17.",
+      "El momento más fuerte es un descubrimiento con información: El descubrimiento con datos, 5 soles frente a más de 40 dólares, está al inicio. Lo que lo explica, que fue el mismo plato en versión gourmet y no el de la calle tal cual, solo aparece insinuado en la frase final. El cierre queda como resumen más que como revelación. (frase: \"Viajó dentro de un plan para prestigiar la cocina peruana, servido como plato de lujo.\") Arreglo: Cerrar con la idea de F16: lo que se exportó no fue el plato de la carretilla, sino una versión pensada para los estándares de la comida gourmet. Así el final responde al contraste del inicio.",
+      "No sobra ninguna frase: Anticipa la conclusión de la frase 11 con casi las mismas pruebas, y el guion nunca planteó la idea de «boca en boca». La frase 6 repite además la 5. (frase: \"El ceviche no se hizo famoso solo de boca en boca.\") Arreglo: Quitar la 10 y fundir la 6 en la 5.",
+      "El oyente seguiría de largo: La frase 9, 'Otros cocineros peruanos también cocinaron ceviche en grandes encuentros de chefs', la pasaría de largo: no dice quiénes ni dónde, es muy vaga y no me da nada concreto."
+     ],
+     "resumen_oyente": "Cuenta que un ceviche cuesta 5 soles en una carretilla de Lima y más de 40 dólares en un restaurante de Doha. Dice que en los noventa el cocinero Gastón Acurio volvió a Lima y quiso sacar la comida peruana del huarique para servirla con tanta calidad que compitiera en cualquier país. Después de años de terrorismo, esa cocina podía devolver orgullo a los peruanos. Creó La Mar, una cevichería elegante, y la abrió en varios países. Otros cocineros peruanos cocinaron ceviche en encuentros de chefs. Al final dice que el ceviche no se hizo famoso solo de boca en boca, sino dentro de un plan para prestigiar la cocina peruana, servido como plato de lujo.",
+     "voz": [
+      "En una carretilla de Lima, un ceviche cuesta 5 soles.",
+      "En un restaurante de Doha, uno parecido cuesta más de 40 dólares.",
+      "¿Cómo llegó tan lejos un plato de la calle?",
+      "En los noventa, el cocinero Gastón Acurio volvió a Lima.",
+      "Quiso sacar la comida peruana del huarique, el comedor sencillo de barrio.",
+      "Su meta era servirla con tanta calidad que compitiera en cualquier país.",
+      "Tras años de terrorismo, esa cocina podía devolverles orgullo a los peruanos.",
+      "Con esa idea creó La Mar, una cevichería elegante, y la abrió en varios países.",
+      "Otros cocineros peruanos también cocinaron ceviche en grandes encuentros de chefs.",
+      "El ceviche no se hizo famoso solo de boca en boca.",
+      "Viajó dentro de un plan para prestigiar la cocina peruana, servido como plato de lujo."
+     ],
+     "llamadas": 3,
+     "usd": 0.437
+    }
+   ],
+   "elegida": 1,
+   "costo": {
+    "llamadas": 9,
+    "usd": 1.1941
+   }
+  }
+ },
+ "consumo": {
+  "llamadas": 11,
+  "entrada": 119267,
+  "salida": 40551,
+  "equivale_usd": 1.305,
+  "seg": 0,
+  "por_etapa": {
+   "inicio": {
+    "llamadas": 11,
+    "entrada": 119267,
+    "salida": 40551,
+    "seg": 338.9
+   }
+  }
+ }
+}
